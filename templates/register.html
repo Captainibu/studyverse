@@ -1,0 +1,99 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Register | StudyVerse
+{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center align-items-center" style="min-height:80vh;">
+
+    <div class="col-md-6">
+
+        <div class="card shadow-lg border-0 rounded-4 p-4">
+
+            <div class="text-center mb-4">
+
+                <h1>🎓</h1>
+
+                <h2 class="fw-bold">Create Account</h2>
+
+                <p class="text-muted">
+                    Join StudyVerse and start managing your studies smarter.
+                </p>
+
+            </div>
+
+            <form action="/register" method="POST">
+
+                <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+
+                    <input
+                        type="text"
+                        class="form-control form-control-lg"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+
+                    <input
+                        type="email"
+                        class="form-control form-control-lg"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+
+                    <input
+                        type="password"
+                        class="form-control form-control-lg"
+                        name="password"
+                        placeholder="Create a password"
+                        required>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Confirm Password</label>
+
+                    <input
+                        type="password"
+                        class="form-control form-control-lg"
+                        name="confirmation"
+                        placeholder="Confirm password"
+                        required>
+                </div>
+
+                <button class="btn btn-success btn-lg w-100">
+                    Create Account
+                </button>
+
+            </form>
+
+            <hr>
+
+            <div class="text-center">
+
+                <p>
+                    Already have an account?
+                </p>
+
+                <a href="/login" class="btn btn-outline-success">
+                    Login
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

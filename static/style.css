@@ -1,0 +1,194 @@
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#222;
+}
+
+.navbar{
+    background:linear-gradient(90deg,#0f172a,#1e293b);
+}
+
+.navbar-brand{
+    font-size:1.6rem;
+    font-weight:700;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:10px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#60a5fa !important;
+}
+
+.btn{
+    border-radius:12px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.display-5{
+    font-weight:700;
+}
+
+.progress{
+    height:12px;
+    border-radius:20px;
+}
+
+.progress-bar{
+    border-radius:20px;
+}
+
+.table{
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#2563eb;
+    color:white;
+}
+
+.table-hover tbody tr:hover{
+    background:#eef4ff;
+}
+
+.form-control,
+.form-select{
+    border-radius:12px;
+    padding:12px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.25);
+}
+
+.badge{
+    font-size:.9rem;
+    padding:8px 12px;
+    border-radius:20px;
+}
+
+
+.modal-content{
+    border:none;
+    border-radius:20px;
+}
+
+
+.display-3{
+    font-weight:700;
+}
+
+.lead{
+    font-size:1.2rem;
+}
+
+footer{
+    margin-top:60px;
+    color:#777;
+}
+
+img{
+    transition:.5s;
+}
+
+img:hover{
+    transform:scale(1.05);
+}
+
+.list-group-item{
+    border:none;
+    margin-bottom:10px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.list-group-item:hover{
+    background:#edf4ff;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#e5e7eb;
+}
+
+.card{
+    animation:fadeUp .5s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.display-3{
+
+font-size:2.4rem;
+
+}
+
+.display-5{
+
+font-size:2rem;
+
+}
+
+.card{
+
+margin-bottom:20px;
+
+}
+
+.navbar-brand{
+
+font-size:1.3rem;
+
+}
+
+}

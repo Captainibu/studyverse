@@ -1,0 +1,132 @@
+{% extends "layout.html" %}
+
+{% block title %}
+StudyVerse | Home
+{% endblock %}
+
+{% block content %}
+
+<div class="row align-items-center min-vh-75">
+
+    <div class="col-lg-6">
+
+        <h1 class="display-3 fw-bold">
+            Organize.<br>
+            Study.<br>
+            Achieve.
+        </h1>
+
+        <p class="lead text-secondary mt-4">
+            Your all-in-one study dashboard for managing tasks,
+            notes, subjects, and tracking your academic progress.
+        </p>
+
+        <div class="mt-4">
+
+            <a href="/register" class="btn btn-primary btn-lg me-3">
+                Get Started
+            </a>
+
+            <a href="/login" class="btn btn-outline-dark btn-lg">
+                Login
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="col-lg-6 text-center">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+             class="img-fluid"
+             style="max-width:420px;">
+
+    </div>
+
+</div>
+
+<hr class="my-5">
+
+<div class="text-center mb-5">
+
+    <h2 class="fw-bold">Why StudyVerse?</h2>
+
+    <p class="text-secondary">
+        Everything a student needs in one beautiful dashboard.
+    </p>
+
+</div>
+
+<div class="row g-4">
+
+    <div class="col-md-4">
+
+        <div class="card shadow h-100 border-0">
+
+            <div class="card-body text-center">
+
+                <h1>📚</h1>
+
+                <h4>Subjects</h4>
+
+                <p class="text-secondary">
+                    Manage every subject with ease.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card shadow h-100 border-0">
+
+            <div class="card-body text-center">
+
+                <h1>✅</h1>
+
+                <h4>Tasks</h4>
+
+                <p class="text-secondary">
+                    Stay productive using daily task lists.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card shadow h-100 border-0">
+
+            <div class="card-body text-center">
+
+                <h1>📝</h1>
+
+                <h4>Notes</h4>
+
+                <p class="text-secondary">
+                    Store all your study notes securely.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="text-center mt-5">
+
+    <a href="/dashboard" class="btn btn-success btn-lg">
+        Open Dashboard →
+    </a>
+
+</div>
+
+{% endblock %}
