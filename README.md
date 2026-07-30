@@ -2,9 +2,10 @@
 
 **StudyVerse** is a web-based study management application developed as my **CS50 Final Project**. It helps students organize their academic life by managing subjects, tasks, and notes through a clean and user-friendly dashboard.
 
----
+# YOUR PROJECT TITLE
+#### Video Demo: (https://drive.google.com/file/d/1Dcvu6ADlj3lt_GYxjTll_w8Zcx_d40fK/view?usp=drive_link)
+#### Description:
 
-## 🚀 Features
 
 ### 🔐 User Authentication
 - User Registration
